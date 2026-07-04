@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Skyline — Weather</title>
+
+<!-- Bootstrap -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+<!-- Boxicons -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/boxicons/2.1.4/css/boxicons.min.css" rel="stylesheet">
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<!-- Custom Styles -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="orb orb1"></div>
+<div class="orb orb2"></div>
+
+<div class="app-shell">
+
+  <!-- Header -->
+  <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
+    <div>
+      <h1 class="brand"><i class='bx bxs-cloud-light-rain'></i> Skyline</h1>
+      <div class="tagline">Aapka mausam, ek nazar mein</div>
+    </div>
+  </div>
+
+  <!-- Search -->
+  <div class="search-wrap">
+    <div class="search-box">
+      <i class='bx bx-search' style="color:var(--text-soft);font-size:1.2rem;"></i>
+      <input id="cityInput" type="text" placeholder="City name  (e.g. Mathura, Delhi, Mumbai)">
+      <button class="btn-locate" id="locateBtn" title="Meri location use karein">
+        <i class='bx bx-current-location'></i>
+      </button>
+      <button class="btn-search" id="searchBtn">
+        <i class='bx bx-search-alt-2'></i> Search
+      </button>
+    </div>
+  </div>
+
+  <!-- Content -->
+  <div id="content">
+    <div class="status-msg">
+      <i class='bx bx-cloud'></i>
+      City search karein ya location button dabayein mausam dekhne ke liye.
+    </div>
+  </div>
+
+</div>
+
+<footer>Data by Open-Meteo • Made with <i class='bx bxs-heart' style="color:var(--accent-gold);"></i> using Bootstrap</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+<!-- Custom Script -->
+<script src="script.js"></script>
+</body>
+</html>
